@@ -1,0 +1,5 @@
+{
+  "name": "AI Creative Suite",
+  "description": "A powerful web application that leverages the Gemini API for a variety of creative tasks. Generate and edit images, create videos from text or photos, and chat with an intelligent AI assistant, all in one place.",
+  "requestFramePermissions": []
+}
